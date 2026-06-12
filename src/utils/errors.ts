@@ -1,4 +1,4 @@
-import { StatusCodes } from "http-status-codes";
+import { StatusCodes } from 'http-status-codes';
 
 export class AppError extends Error {
   public readonly statusCode: number;
@@ -7,7 +7,7 @@ export class AppError extends Error {
   constructor(
     message: string,
     statusCode: number = StatusCodes.INTERNAL_SERVER_ERROR,
-    errors: string | string[] = message
+    errors: string | string[] = message,
   ) {
     super(message);
     this.statusCode = statusCode;

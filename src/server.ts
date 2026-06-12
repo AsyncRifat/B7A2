@@ -1,5 +1,5 @@
-import app from "./app";
-import { env } from "./config/env";
+import app from './app';
+import { env } from './config/env';
 
 if (require.main === module) {
   app.listen(env.port, () => {
